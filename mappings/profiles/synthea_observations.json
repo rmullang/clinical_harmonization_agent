@@ -1,0 +1,167 @@
+{
+  "source": "synthea",
+  "file": "observations.csv",
+  "profiled_rows": 5000,
+  "columns": [
+    {
+      "name": "DATE",
+      "physical_type": "str",
+      "semantic_type": "date",
+      "uncertain": false,
+      "non_null_count": 5000,
+      "null_ratio": 0.0,
+      "distinct_count": 646,
+      "examples": [
+        "2024-07-31T10:54:15Z",
+        "2024-09-04T10:54:15Z",
+        "2024-11-06T10:54:15Z"
+      ],
+      "min": "1999-08-09T01:36:32+00:00",
+      "max": "2026-12-09T01:18:37+00:00"
+    },
+    {
+      "name": "PATIENT",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 5000,
+      "null_ratio": 0.0,
+      "distinct_count": 17,
+      "examples": [
+        "3892ad48-6ded-2aff-b90c-2fb39a3cf361",
+        "4712402d-cacf-6c05-7063-148b5a454be4",
+        "54106d81-2fdb-ea26-cf22-c2a36ead87d1"
+      ]
+    },
+    {
+      "name": "ENCOUNTER",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 4562,
+      "null_ratio": 0.0876,
+      "distinct_count": 193,
+      "examples": [
+        "3892ad48-6ded-2aff-bc90-299bdd8f2a5e",
+        "3892ad48-6ded-2aff-ecc4-d6be3f056b26",
+        "3892ad48-6ded-2aff-8509-d7f2a2f6b926"
+      ]
+    },
+    {
+      "name": "CATEGORY",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 4562,
+      "null_ratio": 0.0876,
+      "distinct_count": 6,
+      "examples": [
+        "vital-signs",
+        "laboratory",
+        "social-history"
+      ],
+      "common_values": {
+        "survey": 2064,
+        "vital-signs": 1339,
+        "laboratory": 1000,
+        "social-history": 155,
+        "procedure": 2
+      }
+    },
+    {
+      "name": "CODE",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 5000,
+      "null_ratio": 0.0,
+      "distinct_count": 109,
+      "examples": [
+        "8302-2",
+        "72514-3",
+        "29463-7"
+      ],
+      "common_values": {
+        "72514-3": 153,
+        "29463-7": 151,
+        "8462-4": 151,
+        "8480-6": 151,
+        "8867-4": 151
+      }
+    },
+    {
+      "name": "DESCRIPTION",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 5000,
+      "null_ratio": 0.0,
+      "distinct_count": 109,
+      "examples": [
+        "Body Height",
+        "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "Body Weight"
+      ],
+      "common_values": {
+        "Pain severity - 0-10 verbal numeric rating [Score] - Reported": 153,
+        "Body Weight": 151,
+        "Diastolic Blood Pressure": 151,
+        "Systolic Blood Pressure": 151,
+        "Heart rate": 151
+      }
+    },
+    {
+      "name": "VALUE",
+      "physical_type": "str",
+      "semantic_type": "mixed_numeric_text",
+      "uncertain": true,
+      "non_null_count": 5000,
+      "null_ratio": 0.0,
+      "distinct_count": 929,
+      "examples": [
+        "54.1",
+        "3.0",
+        "4.2"
+      ]
+    },
+    {
+      "name": "UNITS",
+      "physical_type": "str",
+      "semantic_type": "unit_candidate",
+      "uncertain": false,
+      "non_null_count": 3199,
+      "null_ratio": 0.3602,
+      "distinct_count": 25,
+      "examples": [
+        "cm",
+        "{score}",
+        "kg"
+      ],
+      "common_values": {
+        "{score}": 536,
+        "mg/dL": 326,
+        "mm[Hg]": 302,
+        "/min": 302,
+        "a": 292
+      }
+    },
+    {
+      "name": "TYPE",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 5000,
+      "null_ratio": 0.0,
+      "distinct_count": 2,
+      "examples": [
+        "numeric",
+        "text"
+      ],
+      "common_values": {
+        "numeric": 3113,
+        "text": 1887
+      }
+    }
+  ],
+  "schema_fingerprint": "sha256:7c0bbf4bd7d6dce08cd543addc960d68692019139bfb58f4c7f49848bd70e7a3"
+}

@@ -11,4 +11,7 @@ Not mapped columns
 first run
 Patients: input=118 rejected=0null_birth_dates=0 newly_loaded=118 total=118
 
-
+=== Load summary ===
+              input  rejected  loaded  total
+patients        118         0       0    118
+observations  94255         0   94255  94255

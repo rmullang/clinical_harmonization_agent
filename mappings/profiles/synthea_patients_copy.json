@@ -1,0 +1,451 @@
+{
+  "source": "synthea",
+  "file": "patients_copy.csv",
+  "profiled_rows": 118,
+  "columns": [
+    {
+      "name": "Id",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 118,
+      "examples": [
+        "3892ad48-6ded-2aff-b90c-2fb39a3cf361",
+        "4712402d-cacf-6c05-7063-148b5a454be4",
+        "54106d81-2fdb-ea26-cf22-c2a36ead87d1"
+      ]
+    },
+    {
+      "name": "DOB",
+      "physical_type": "str",
+      "semantic_type": "date",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 100,
+      "examples": [
+        "2024-07-31",
+        "1974-03-26",
+        "2005-04-28"
+      ],
+      "min": "1922-02-09T00:00:00+00:00",
+      "max": "2026-12-06T00:00:00+00:00"
+    },
+    {
+      "name": "DEATHDATE",
+      "physical_type": "str",
+      "semantic_type": "date",
+      "uncertain": false,
+      "non_null_count": 18,
+      "null_ratio": 0.8475,
+      "distinct_count": 18,
+      "examples": [
+        "2020-06-10",
+        "2004-09-25",
+        "1978-08-01"
+      ],
+      "min": "1976-12-15T00:00:00+00:00",
+      "max": "2026-07-29T00:00:00+00:00"
+    },
+    {
+      "name": "SSN",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 118,
+      "examples": [
+        "999-33-6744",
+        "999-76-3736",
+        "999-43-8772"
+      ]
+    },
+    {
+      "name": "DRIVERS",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 96,
+      "null_ratio": 0.1864,
+      "distinct_count": 96,
+      "examples": [
+        "S99948875",
+        "S99946343",
+        "S99980198"
+      ]
+    },
+    {
+      "name": "PASSPORT",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 92,
+      "null_ratio": 0.2203,
+      "distinct_count": 92,
+      "examples": [
+        "X58223870X",
+        "X07882030X",
+        "X04696795X"
+      ]
+    },
+    {
+      "name": "PREFIX",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 96,
+      "null_ratio": 0.1864,
+      "distinct_count": 3,
+      "examples": [
+        "Mrs.",
+        "Mr.",
+        "Ms."
+      ],
+      "common_values": {
+        "Mr.": 52,
+        "Mrs.": 29,
+        "Ms.": 15
+      }
+    },
+    {
+      "name": "FIRST",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 116,
+      "examples": [
+        "Queen50",
+        "Latia151",
+        "Reginald96"
+      ]
+    },
+    {
+      "name": "MIDDLE",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 96,
+      "null_ratio": 0.1864,
+      "distinct_count": 95,
+      "examples": [
+        "Laquita685",
+        "Meghann680",
+        "Minh326"
+      ]
+    },
+    {
+      "name": "LAST",
+      "physical_type": "str",
+      "semantic_type": "text",
+      "uncertain": true,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 107,
+      "examples": [
+        "Hermiston71",
+        "Cummings51",
+        "Treutel973"
+      ]
+    },
+    {
+      "name": "SUFFIX",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 1,
+      "null_ratio": 0.9915,
+      "distinct_count": 1,
+      "examples": [
+        "PhD"
+      ],
+      "common_values": {
+        "PhD": 1
+      }
+    },
+    {
+      "name": "MAIDEN",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 29,
+      "null_ratio": 0.7542,
+      "distinct_count": 28,
+      "examples": [
+        "Conn188",
+        "Lind531",
+        "Swift555"
+      ]
+    },
+    {
+      "name": "MARITAL",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 80,
+      "null_ratio": 0.322,
+      "distinct_count": 4,
+      "examples": [
+        "M",
+        "D",
+        "W"
+      ],
+      "common_values": {
+        "M": 41,
+        "S": 22,
+        "D": 15,
+        "W": 2
+      }
+    },
+    {
+      "name": "RACE",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 6,
+      "examples": [
+        "white",
+        "asian",
+        "black"
+      ],
+      "common_values": {
+        "white": 98,
+        "black": 11,
+        "asian": 6,
+        "native": 1,
+        "other": 1
+      }
+    },
+    {
+      "name": "ETHNICITY",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 2,
+      "examples": [
+        "nonhispanic",
+        "hispanic"
+      ],
+      "common_values": {
+        "nonhispanic": 115,
+        "hispanic": 3
+      }
+    },
+    {
+      "name": "GENDER",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 2,
+      "examples": [
+        "F",
+        "M"
+      ],
+      "common_values": {
+        "M": 61,
+        "F": 57
+      }
+    },
+    {
+      "name": "BIRTHPLACE",
+      "physical_type": "str",
+      "semantic_type": "text",
+      "uncertain": true,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 85,
+      "examples": [
+        "Adams  Massachusetts  US",
+        "Boston  Massachusetts  US",
+        "Wakefield  Massachusetts  US"
+      ]
+    },
+    {
+      "name": "ADDRESS",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 118,
+      "examples": [
+        "732 Kuhlman Manor",
+        "222 Schaefer Park Apt 97",
+        "1036 Mante Drive Unit 58"
+      ]
+    },
+    {
+      "name": "CITY",
+      "physical_type": "str",
+      "semantic_type": "text",
+      "uncertain": true,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 63,
+      "examples": [
+        "Palmer",
+        "Melrose",
+        "Stoughton"
+      ]
+    },
+    {
+      "name": "STATE",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 1,
+      "examples": [
+        "Massachusetts"
+      ],
+      "common_values": {
+        "Massachusetts": 118
+      }
+    },
+    {
+      "name": "COUNTY",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 11,
+      "examples": [
+        "Hampden County",
+        "Middlesex County",
+        "Norfolk County"
+      ],
+      "common_values": {
+        "Essex County": 19,
+        "Middlesex County": 18,
+        "Worcester County": 17,
+        "Suffolk County": 15,
+        "Plymouth County": 15
+      }
+    },
+    {
+      "name": "FIPS",
+      "physical_type": "str",
+      "semantic_type": "numeric",
+      "uncertain": false,
+      "non_null_count": 87,
+      "null_ratio": 0.2627,
+      "distinct_count": 11,
+      "examples": [
+        "25013",
+        "25017",
+        "25027"
+      ],
+      "min": 25001.0,
+      "max": 25027.0
+    },
+    {
+      "name": "ZIP",
+      "physical_type": "str",
+      "semantic_type": "numeric",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 61,
+      "examples": [
+        "01079",
+        "02176",
+        "00000"
+      ],
+      "min": 0.0,
+      "max": 2790.0
+    },
+    {
+      "name": "LAT",
+      "physical_type": "str",
+      "semantic_type": "numeric",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 118,
+      "examples": [
+        "42.21421095224802",
+        "42.46692460341576",
+        "42.14051679996527"
+      ],
+      "min": 41.56464539301704,
+      "max": 42.75855806482285
+    },
+    {
+      "name": "LON",
+      "physical_type": "str",
+      "semantic_type": "numeric",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 118,
+      "examples": [
+        "-72.2855734883878",
+        "-71.06932523787775",
+        "-71.0728466581166"
+      ],
+      "min": -73.31822997576337,
+      "max": -70.2550764509089
+    },
+    {
+      "name": "HEALTHCARE_EXPENSES",
+      "physical_type": "str",
+      "semantic_type": "numeric",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 117,
+      "examples": [
+        "200.00",
+        "291514.14",
+        "4460.93"
+      ],
+      "min": 200.0,
+      "max": 1324757.71
+    },
+    {
+      "name": "HEALTHCARE_COVERAGE",
+      "physical_type": "str",
+      "semantic_type": "numeric",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 114,
+      "examples": [
+        "6024.19",
+        "472340.26",
+        "55276.55"
+      ],
+      "min": 0.0,
+      "max": 2700352.56
+    },
+    {
+      "name": "INCOME",
+      "physical_type": "str",
+      "semantic_type": "numeric",
+      "uncertain": false,
+      "non_null_count": 118,
+      "null_ratio": 0.0,
+      "distinct_count": 100,
+      "examples": [
+        "17506",
+        "123709",
+        "22475"
+      ],
+      "min": 2809.0,
+      "max": 853825.0
+    }
+  ],
+  "schema_fingerprint": "sha256:71f005cabeaa59fdd22c3ed06869c6edfe7414581ddbcc9d76a26661d30ee6ab"
+}
