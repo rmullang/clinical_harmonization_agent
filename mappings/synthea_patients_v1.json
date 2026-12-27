@@ -1,0 +1,215 @@
+{
+  "source": "synthea",
+  "file": "patients.csv",
+  "target_table": "patient",
+  "mapping_version": 1,
+  "status": "approved",
+  "model": "gemini-helium",
+  "profile_path": "mappings/profiles/synthea_patients.json",
+  "profile_fingerprint": "sha256:9a542d3e9a83cadc2d1caae58864371cf3abb7d5a3b7a54e054037fe3f04c4a8",
+  "mappings": [
+    {
+      "source_field": "Id",
+      "target_field": "patient.source_record_id",
+      "transform_name": "to_string",
+      "reasoning": "Unique non-null identifier for each patient record maps to source record ID.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "BIRTHDATE",
+      "target_field": "patient.birth_date",
+      "transform_name": "parse_date",
+      "reasoning": "Date column containing patient birth dates in ISO format.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "DEATHDATE",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for death date.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "SSN",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for social security number.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "DRIVERS",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for driver license identifier.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "PASSPORT",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for passport identifier.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "PREFIX",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for name prefix.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "FIRST",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for first name.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "MIDDLE",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for middle name.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "LAST",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for last name.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "SUFFIX",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for name suffix.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "MAIDEN",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for maiden name.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "MARITAL",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for marital status.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "RACE",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for race.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "ETHNICITY",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for ethnicity.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "GENDER",
+      "target_field": "patient.gender",
+      "transform_name": "normalize_gender",
+      "reasoning": "Categorical column with values M and F directly maps to patient gender.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "BIRTHPLACE",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for birthplace.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "ADDRESS",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for street address.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "CITY",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for city.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "STATE",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for state.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "COUNTY",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for county.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "FIPS",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for FIPS code.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "ZIP",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for ZIP code.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "LAT",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for latitude.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "LON",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for longitude.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "HEALTHCARE_EXPENSES",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for healthcare expenses.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "HEALTHCARE_COVERAGE",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for healthcare coverage.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "INCOME",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No matching target field for income.",
+      "confidence": 0.99
+    }
+  ],
+  "validation": {
+    "problems": [],
+    "warnings": [],
+    "evidence": {}
+  },
+  "approved_by": "synthea_patients_approved.json",
+  "approved_at": "2026-12-27T08:12:20+00:00"
+}

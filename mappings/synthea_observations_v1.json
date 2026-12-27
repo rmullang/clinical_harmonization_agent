@@ -1,0 +1,82 @@
+{
+  "source": "synthea",
+  "file": "observations.csv",
+  "target_table": "clinical_observation",
+  "mapping_version": 1,
+  "status": "approved",
+  "model": "gemini-helium",
+  "profile_path": "mappings/profiles/synthea_observations.json",
+  "profile_fingerprint": "sha256:7c0bbf4bd7d6dce08cd543addc960d68692019139bfb58f4c7f49848bd70e7a3",
+  "mappings": [
+    {
+      "source_field": "DATE",
+      "target_field": "clinical_observation.observation_date",
+      "transform_name": "parse_date",
+      "reasoning": "Column contains ISO-8601 date-time timestamps matching the observation date field.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "PATIENT",
+      "target_field": "clinical_observation.source_patient_id",
+      "transform_name": "copy",
+      "reasoning": "Column is a non-null identifier candidate representing the patient ID.",
+      "confidence": 0.98
+    },
+    {
+      "source_field": "ENCOUNTER",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No encounter identifier field exists in the target schema.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "CATEGORY",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No observation category field exists in the target schema.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "CODE",
+      "target_field": "clinical_observation.code",
+      "transform_name": "copy",
+      "reasoning": "Column contains standard clinical observation codes (e.g., LOINC codes) matching the code field.",
+      "confidence": 0.98
+    },
+    {
+      "source_field": "DESCRIPTION",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No description or display text field exists in the target schema.",
+      "confidence": 0.98
+    },
+    {
+      "source_field": "VALUE",
+      "target_field": "clinical_observation.value",
+      "transform_name": "to_string",
+      "reasoning": "Column represents the observation value and contains mixed numeric and text entries according to the profile and TYPE column (3113 numeric, 1887 text), so to_string avoids dropping non-numeric values.",
+      "confidence": 0.85
+    },
+    {
+      "source_field": "UNITS",
+      "target_field": "clinical_observation.unit",
+      "transform_name": "copy",
+      "reasoning": "Column contains measurement unit strings (e.g., cm, kg, mg/dL) matching the unit field.",
+      "confidence": 0.98
+    },
+    {
+      "source_field": "TYPE",
+      "target_field": null,
+      "transform_name": "skip",
+      "reasoning": "No value data-type indicator field exists in the target schema.",
+      "confidence": 0.99
+    }
+  ],
+  "validation": {
+    "problems": [],
+    "warnings": [],
+    "evidence": {}
+  },
+  "approved_by": "synthea_observations_approved.json",
+  "approved_at": "2026-12-27T08:13:40+00:00"
+}
