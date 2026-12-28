@@ -34,3 +34,7 @@ def test_mixed_values_are_flagged_uncertain(tmp_path):
     col = profile_csv(write_csv(tmp_path, {"VALUE": values}), "test")["columns"][0]
     assert col["semantic_type"] == "mixed_numeric_text"
     assert col["uncertain"] is True
+
+def test_day_first_dates_are_dates(tmp_path):
+    path = write_csv(tmp_path, {"DOB": ["13/06/1984", "25/12/1990", "02/01/2001"]})
+    assert profile_csv(path, "test")["columns"][0]["semantic_type"] == "date"

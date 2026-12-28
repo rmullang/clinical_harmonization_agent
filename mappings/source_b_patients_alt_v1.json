@@ -1,0 +1,53 @@
+{
+  "source": "source_b",
+  "file": "patients_alt.csv",
+  "target_table": "patient",
+  "mapping_version": 1,
+  "status": "approved",
+  "model": "gemini-helium",
+  "profile_path": "mappings/profiles/source_b_patients_alt.json",
+  "profile_fingerprint": "sha256:77e36901127982bfe13903a6b729e3b4943637eba3ed689d45a300856f1c4865",
+  "mappings": [
+    {
+      "source_field": "sex",
+      "target_field": "patient.gender",
+      "transform_name": "normalize_gender",
+      "reasoning": "Column name sex with values Male and Female maps to patient gender and should be normalized.",
+      "confidence": 0.99
+    },
+    {
+      "source_field": "subject_id",
+      "target_field": "patient.source_record_id",
+      "transform_name": "to_string",
+      "reasoning": "Column subject_id is a unique identifier candidate covering all 50 records and maps to the patient source record ID.",
+      "confidence": 0.95
+    },
+    {
+      "source_field": "dob",
+      "target_field": "patient.birth_date",
+      "transform_name": "parse_date",
+      "reasoning": "Column name dob denotes date of birth and contains date strings in DD/MM/YYYY format requiring parsing.",
+      "confidence": 0.99
+    }
+  ],
+  "validation": {
+    "problems": [],
+    "warnings": [],
+    "evidence": {
+      "sex": {
+        "profile_semantic_type": "categorical",
+        "transform_compatible": true
+      },
+      "subject_id": {
+        "profile_semantic_type": "identifier_candidate",
+        "transform_compatible": true
+      },
+      "dob": {
+        "profile_semantic_type": "date",
+        "transform_compatible": true
+      }
+    }
+  },
+  "approved_by": "patient_alt_approved",
+  "approved_at": "2026-12-28T12:58:10+00:00"
+}

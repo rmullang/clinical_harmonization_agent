@@ -21,13 +21,21 @@ def normalize_name(name):
     """Normalize a name by lowercasing and replacing non-alphanumeric characters with underscores."""
     return re.sub(r"[^a-z0-9]+", "_", str(name).strip().lower()).strip("_")
 
+def parse_dates(values):
+    month_first = pd.to_datetime(values, errors="coerce", utc=True)
+    day_first = pd.to_datetime(values, errors="coerce", utc=True, dayfirst=True)
+    if month_first.notna().sum() >= day_first.notna().sum():
+        return month_first
+    return day_first
+
+
 def infer_semantic_type(values):
 
     n = len(values)
     if n == 0:
         return "empty"
     if values.str.match(DATE_RE).mean() >= 0.95:
-        parsed = pd.to_datetime(values, errors='coerce', utc=True)
+        parsed = parse_dates(values)
         if parsed.notna().mean() >= 0.95:
             return "date"
     if values.str.match(UUID_RE).mean() >= 0.95:
@@ -76,7 +84,7 @@ def profile_column(series, total_rows):
         nums = pd.to_numeric(values, errors='coerce').dropna()
         info["min"], info["max"] = float(nums.min()), float(nums.max())
     if semantic == "date": 
-        dates = pd.to_datetime(values, errors='coerce', utc=True).dropna()
+        dates = parse_dates(values).dropna()
         info["min"] = dates.min().isoformat()
         info["max"] = dates.max().isoformat()
     return info
