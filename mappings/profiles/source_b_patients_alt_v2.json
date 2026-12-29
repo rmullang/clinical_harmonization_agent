@@ -1,0 +1,55 @@
+{
+  "source": "source_b",
+  "file": "patients_alt_v2.csv",
+  "profiled_rows": 50,
+  "columns": [
+    {
+      "name": "sex",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 50,
+      "null_ratio": 0.0,
+      "distinct_count": 2,
+      "examples": [
+        "Female",
+        "Male"
+      ],
+      "common_values": {
+        "Male": 26,
+        "Female": 24
+      }
+    },
+    {
+      "name": "subject_id",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 50,
+      "null_ratio": 0.0,
+      "distinct_count": 50,
+      "examples": [
+        "3892ad48-6ded-2aff-b90c-2fb39a3cf361",
+        "4712402d-cacf-6c05-7063-148b5a454be4",
+        "54106d81-2fdb-ea26-cf22-c2a36ead87d1"
+      ]
+    },
+    {
+      "name": "date_of_birth",
+      "physical_type": "str",
+      "semantic_type": "date",
+      "uncertain": false,
+      "non_null_count": 50,
+      "null_ratio": 0.0,
+      "distinct_count": 45,
+      "examples": [
+        "31/07/2024",
+        "26/03/1974",
+        "28/04/2005"
+      ],
+      "min": "1928-04-14T00:00:00+00:00",
+      "max": "2026-12-06T00:00:00+00:00"
+    }
+  ],
+  "schema_fingerprint": "sha256:d3d911bb90efb8e30bcba6a54c7678f6f5ab5c6ec272b50b18143a1d14ac02aa"
+}

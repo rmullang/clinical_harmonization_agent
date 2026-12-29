@@ -1,0 +1,41 @@
+{
+  "source": "source_b",
+  "file": "patients_alt_missing_id.csv",
+  "profiled_rows": 50,
+  "columns": [
+    {
+      "name": "sex",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 50,
+      "null_ratio": 0.0,
+      "distinct_count": 2,
+      "examples": [
+        "Female",
+        "Male"
+      ],
+      "common_values": {
+        "Male": 26,
+        "Female": 24
+      }
+    },
+    {
+      "name": "dob",
+      "physical_type": "str",
+      "semantic_type": "date",
+      "uncertain": false,
+      "non_null_count": 50,
+      "null_ratio": 0.0,
+      "distinct_count": 45,
+      "examples": [
+        "31/07/2024",
+        "26/03/1974",
+        "28/04/2005"
+      ],
+      "min": "1928-04-14T00:00:00+00:00",
+      "max": "2026-12-06T00:00:00+00:00"
+    }
+  ],
+  "schema_fingerprint": "sha256:6789d207b96a34c675b8aacd60dbeb61958867fbaba5fb0e7985a18b710e329f"
+}

@@ -1,0 +1,55 @@
+{
+  "source": "source_b",
+  "file": "patients_alt_badtype.csv",
+  "profiled_rows": 50,
+  "columns": [
+    {
+      "name": "sex",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 50,
+      "null_ratio": 0.0,
+      "distinct_count": 2,
+      "examples": [
+        "Female",
+        "Male"
+      ],
+      "common_values": {
+        "Male": 26,
+        "Female": 24
+      }
+    },
+    {
+      "name": "subject_id",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 50,
+      "null_ratio": 0.0,
+      "distinct_count": 50,
+      "examples": [
+        "3892ad48-6ded-2aff-b90c-2fb39a3cf361",
+        "4712402d-cacf-6c05-7063-148b5a454be4",
+        "54106d81-2fdb-ea26-cf22-c2a36ead87d1"
+      ]
+    },
+    {
+      "name": "dob",
+      "physical_type": "str",
+      "semantic_type": "numeric",
+      "uncertain": false,
+      "non_null_count": 50,
+      "null_ratio": 0.0,
+      "distinct_count": 50,
+      "examples": [
+        "19000",
+        "19001",
+        "19002"
+      ],
+      "min": 19000.0,
+      "max": 19049.0
+    }
+  ],
+  "schema_fingerprint": "sha256:769c150af9707f2ad965cc6f739325d3cbaebedaaf7b1c6e441ef2448356ff39"
+}

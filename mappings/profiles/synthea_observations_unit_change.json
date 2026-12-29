@@ -1,0 +1,167 @@
+{
+  "source": "synthea",
+  "file": "observations_unit_change.csv",
+  "profiled_rows": 2000,
+  "columns": [
+    {
+      "name": "DATE",
+      "physical_type": "str",
+      "semantic_type": "date",
+      "uncertain": false,
+      "non_null_count": 2000,
+      "null_ratio": 0.0,
+      "distinct_count": 294,
+      "examples": [
+        "2024-07-31T10:54:15Z",
+        "2024-09-04T10:54:15Z",
+        "2024-11-06T10:54:15Z"
+      ],
+      "min": "2010-09-09T04:30:41+00:00",
+      "max": "2026-11-14T17:36:29+00:00"
+    },
+    {
+      "name": "PATIENT",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 2000,
+      "null_ratio": 0.0,
+      "distinct_count": 8,
+      "examples": [
+        "3892ad48-6ded-2aff-b90c-2fb39a3cf361",
+        "4712402d-cacf-6c05-7063-148b5a454be4",
+        "54106d81-2fdb-ea26-cf22-c2a36ead87d1"
+      ]
+    },
+    {
+      "name": "ENCOUNTER",
+      "physical_type": "str",
+      "semantic_type": "identifier_candidate",
+      "uncertain": false,
+      "non_null_count": 1793,
+      "null_ratio": 0.1035,
+      "distinct_count": 92,
+      "examples": [
+        "3892ad48-6ded-2aff-bc90-299bdd8f2a5e",
+        "3892ad48-6ded-2aff-ecc4-d6be3f056b26",
+        "3892ad48-6ded-2aff-8509-d7f2a2f6b926"
+      ]
+    },
+    {
+      "name": "CATEGORY",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 1793,
+      "null_ratio": 0.1035,
+      "distinct_count": 5,
+      "examples": [
+        "vital-signs",
+        "laboratory",
+        "social-history"
+      ],
+      "common_values": {
+        "survey": 847,
+        "vital-signs": 515,
+        "laboratory": 368,
+        "social-history": 61,
+        "procedure": 2
+      }
+    },
+    {
+      "name": "CODE",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 2000,
+      "null_ratio": 0.0,
+      "distinct_count": 89,
+      "examples": [
+        "8302-2",
+        "72514-3",
+        "29463-7"
+      ],
+      "common_values": {
+        "QALY": 69,
+        "DALY": 69,
+        "QOLS": 69,
+        "72514-3": 61,
+        "8302-2": 59
+      }
+    },
+    {
+      "name": "DESCRIPTION",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 2000,
+      "null_ratio": 0.0,
+      "distinct_count": 89,
+      "examples": [
+        "Body Height",
+        "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+        "Body Weight"
+      ],
+      "common_values": {
+        "QALY": 69,
+        "DALY": 69,
+        "QOLS": 69,
+        "Pain severity - 0-10 verbal numeric rating [Score] - Reported": 61,
+        "Body Height": 59
+      }
+    },
+    {
+      "name": "VALUE",
+      "physical_type": "str",
+      "semantic_type": "mixed_numeric_text",
+      "uncertain": true,
+      "non_null_count": 2000,
+      "null_ratio": 0.0,
+      "distinct_count": 551,
+      "examples": [
+        "54.1",
+        "3.0",
+        "4.2"
+      ]
+    },
+    {
+      "name": "UNITS",
+      "physical_type": "str",
+      "semantic_type": "unit_candidate",
+      "uncertain": false,
+      "non_null_count": 1286,
+      "null_ratio": 0.357,
+      "distinct_count": 24,
+      "examples": [
+        "cm",
+        "{score}",
+        "lb"
+      ],
+      "common_values": {
+        "{score}": 251,
+        "a": 138,
+        "mm[Hg]": 118,
+        "/min": 118,
+        "mg/dL": 106
+      }
+    },
+    {
+      "name": "TYPE",
+      "physical_type": "str",
+      "semantic_type": "categorical",
+      "uncertain": false,
+      "non_null_count": 2000,
+      "null_ratio": 0.0,
+      "distinct_count": 2,
+      "examples": [
+        "numeric",
+        "text"
+      ],
+      "common_values": {
+        "numeric": 1252,
+        "text": 748
+      }
+    }
+  ],
+  "schema_fingerprint": "sha256:7c0bbf4bd7d6dce08cd543addc960d68692019139bfb58f4c7f49848bd70e7a3"
+}

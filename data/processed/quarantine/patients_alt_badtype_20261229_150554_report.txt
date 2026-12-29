@@ -1,0 +1,11 @@
+DRIFT REVIEW REPORT
+File: data/raw/source_b/patients_alt_badtype.csv
+Mapping: mappings/source_b_patients_alt_v1.json
+Decision: QUARANTINE
+
+- type_changed: {"name": "dob", "from": "date", "to": "numeric"}
+
+Added columns: 
+Removed columns: 
+
+Action: fix the source or approve a new mapping by hand; do not load this file.

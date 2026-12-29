@@ -1,0 +1,11 @@
+DRIFT REVIEW REPORT
+File: data/raw/source_b/patients_alt_missing_id.csv
+Mapping: mappings/source_b_patients_alt_v1.json
+Decision: QUARANTINE
+
+- missing_identifier: "subject_id"
+
+Added columns: 
+Removed columns: subject_id
+
+Action: fix the source or approve a new mapping by hand; do not load this file.
