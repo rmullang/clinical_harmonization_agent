@@ -1,0 +1,12 @@
+DRIFT REVIEW REPORT
+File: data/raw/source_b/patients_alt_missing_id.csv
+Mapping: mappings/source_b_patients_alt_v2.json
+Decision: QUARANTINE
+
+- missing_identifier: "subject_id"
+  Gemini (advisory): is_rename=True, confidence=0.99, The column name dob is the standard abbreviation for date_of_birth and aligns with patient.birth_date. Both columns share identical physical type (str), semantic type (date), non-null count (50), null ratio (0.0), distinct count (45), examples, minimum date, and maximum date.
+
+Added columns: dob
+Removed columns: date_of_birth, subject_id
+
+Action: fix the source or approve a new mapping by hand; do not load this file.
