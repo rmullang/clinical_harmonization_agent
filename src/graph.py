@@ -69,7 +69,7 @@ def build_graph(ask=ask_gemini_rename, loader=load_patient_source):
             return fail(state, "retrieve_mapping", "profile " + str(previous_path) + " not found")
         previous = json.loads(previous_path.read_text(encoding="utf-8"))
         message = "using " + path.name + " version " + str(mapping["mapping_version"])
-        return {"mapping": mapping, "active_mapping_path": str(path),
+        return {"mapping": mapping, "active_mapping_path": path.as_posix(),
                 "previous_profile": previous, "log": note(state, "retrieve_mapping", message)}
 
     def detect_drift(state):
@@ -89,7 +89,7 @@ def build_graph(ask=ask_gemini_rename, loader=load_patient_source):
                    "decision": result["decision"], "mapping_version": version,
                    "new_mapping": str(new_path)})
         mapping = json.loads(new_path.read_text(encoding="utf-8"))
-        return {"mapping": mapping, "active_mapping_path": str(new_path),
+        return {"mapping": mapping, "active_mapping_path": new_path.as_posix(),
                 "log": note(state, "apply_revision", "created " + new_path.name)}
  
     def quarantine_review(state):
