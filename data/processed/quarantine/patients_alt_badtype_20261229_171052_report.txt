@@ -1,0 +1,11 @@
+DRIFT REVIEW REPORT
+File: data/raw/source_b/patients_alt_badtype.csv
+Mapping: mappings\source_b_patients_alt_v2.json
+Decision: QUARANTINE
+
+- ambiguous_rename: {"removed": "date_of_birth", "candidates": []}
+
+Added columns: dob
+Removed columns: date_of_birth
+
+Action: fix the source or approve a new mapping by hand; do not load this file.
